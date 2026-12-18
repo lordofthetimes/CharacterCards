@@ -30,7 +30,7 @@ Players can also use MiniMessage formatting to add color and effects to the text
 /local (message) - without argument it toggles on|off local chat and with argument it sends message in local chat with default radius of 100
 /localspy - spy on all messages in local chat
 /charactercard-admin clear <player> - clears character card foor another player
-/charactercard-admin set <name;age;race;description;lore> <value> - set data for character card of another player
+/charactercard-admin set <name;age;race;description;lore> <player> <value> - set data for character card of another player
 ```
 ### Permissions
 ```
