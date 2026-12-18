@@ -101,17 +101,9 @@ public class CharacterCommand {
                 .withSubcommand(
                         new CommandAPICommand("clear")
                                 .withPermission("charactercard.character.clear")
-                                .withOptionalArguments(new StringArgument("player")
-                                        .replaceSuggestions(suggestPlayers())
-                                        .withPermission("charactercard.character.clear.self"))
                                 .executes((sender,args)->{
                                     if(sender instanceof Player player && !isOnCooldown(player)){
-                                        if(args.get("player") == null){
-                                            clearData(player,player);
-                                        }
-                                        else{
-                                            if(player.hasPermission("charactercard.character.clear.others")) executeCommand(args.get("player").toString(),player, this::clearData);
-                                        }
+                                        clearData(player,player);
                                     }
                                 })
                 )

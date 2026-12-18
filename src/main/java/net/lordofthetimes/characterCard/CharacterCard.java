@@ -8,10 +8,7 @@ import dev.dejvokep.boostedyaml.settings.loader.LoaderSettings;
 import dev.dejvokep.boostedyaml.settings.updater.UpdaterSettings;
 import dev.jorel.commandapi.CommandAPI;
 import dev.jorel.commandapi.CommandAPIPaperConfig;
-import net.lordofthetimes.characterCard.commands.CharacterCommand;
-import net.lordofthetimes.characterCard.commands.LocalCommand;
-import net.lordofthetimes.characterCard.commands.RealNameCommand;
-import net.lordofthetimes.characterCard.commands.ReloadCommand;
+import net.lordofthetimes.characterCard.commands.*;
 import net.lordofthetimes.characterCard.database.DatabaseManager;
 
 import net.lordofthetimes.characterCard.hooks.CharacterCardPlaceholderExpansion;
@@ -51,6 +48,7 @@ public final class CharacterCard extends JavaPlugin {
     public RealNameCommand realNameCommand;
     public LocalCommand localCommand;
     public CharacterCommand characterCommand;
+    public CharacterCommandAdmin characterCommandAdmin;
     public ReloadCommand reloadCommand;
 
     public CharacterManager playerJoinListener;
@@ -139,6 +137,7 @@ public final class CharacterCard extends JavaPlugin {
             enablePAPISupport();
         }
         characterCommand = new CharacterCommand(this, db);
+        characterCommandAdmin = new CharacterCommandAdmin(this, db);
 
 
         playerJoinListener = new CharacterManager(db,this);

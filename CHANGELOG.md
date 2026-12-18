@@ -1,1 +1,2 @@
-- added support for paper 26.3
+- added /charactercard-admin command and permissions
+- removed player argument for /charactercard clear and moved it to /charactercard-admin clear

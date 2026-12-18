@@ -25,10 +25,12 @@ Players can also use MiniMessage formatting to add color and effects to the text
 /character help
 /character book <player> - opens a character card in form of a bug gui
 /character chat <player> - shows character card as formatted chat message
-/character clear <player> - clears character card
+/character clear  - clears your character card
 /character set <name;age;race;description;lore> <value> - allows players to set their data for character card
 /local (message) - without argument it toggles on|off local chat and with argument it sends message in local chat with default radius of 100
 /localspy - spy on all messages in local chat
+/charactercard-admin clear <player> - clears character card foor another player
+/charactercard-admin set <name;age;race;description;lore> <value> - set data for character card of another player
 ```
 ### Permissions
 ```
@@ -44,6 +46,9 @@ charactercard.updateinfo
 charactercard.local
 charactercard.localspy
 charactercard.realname
+charactercard.admin
+charactercard.admin.clear
+charactercard.admin.set
 ```
 ### Placeholders (PAPI)
 ```
